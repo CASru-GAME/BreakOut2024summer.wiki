@@ -2,6 +2,7 @@
 
 ### コマンド関係
 - コマンド選択
+https://soundeffect-lab.info/sound/button/mp3/cursor9.mp3
 - コマンド決定
 
 ### ゲーム本編中
