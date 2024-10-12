@@ -1,8 +1,9 @@
 ## SEを配置するイベント一覧
 
+以下リンクから
+https://www.springin.org/sound-stock/subcategory/8bit/
+
 ### コマンド関係
-- コマンド選択
-https://soundeffect-lab.info/sound/button/mp3/cursor9.mp3
 - コマンド決定
 
 ### ゲーム本編中
@@ -11,6 +12,7 @@ https://soundeffect-lab.info/sound/button/mp3/cursor9.mp3
 - ステージクリア時
 - Esc押下時
 - ゲーム終了時
+- パーク獲得時
 
 ### リザルト中
 - シーン読み込み直後
