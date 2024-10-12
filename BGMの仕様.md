@@ -1,4 +1,4 @@
-## BGM
+## BGM:配列上の番号
 - タイトル:0
 https://dova-s.jp/bgm/play21229.html
 - W1:1
